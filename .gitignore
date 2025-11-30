@@ -1,0 +1,37 @@
+# Binaries built by Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+bin/
+build/
+dist/
+cmd/api/main
+
+# Test cache
+*.test
+*.out
+
+# Logs
+*.log
+
+# Vendor (optional)
+vendor/
+
+# Env files
+.env
+.env.local
+.env.*
+!.env.example   # Biar file contoh env tetap di commit
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

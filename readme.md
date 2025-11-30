@@ -1,0 +1,1 @@
+ini merupakan contoh autentikasi menggunakan golang dengan framework gin beserta gorm dengan database postgresql.
